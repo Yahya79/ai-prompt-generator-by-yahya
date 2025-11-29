@@ -1,0 +1,159 @@
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #1A2C5B;     /* كحلي داكن احترافي */
+    --secondary-color: #607D8B;   /* رمادي متوازن */
+    --whatsapp-color: #25D366;    /* الأخضر الخاص بالواتساب */
+    --email-color: #D44638;       /* الأحمر الخاص بالبريد (لجوجل) */
+    --background-color: #F7F7F7;  /* خلفية رمادية فاتحة جداً */
+    --container-bg: #FFFFFF;      
+    --border-radius: 8px;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 30px 15px;
+    color: #333;
+    text-align: right;
+    direction: rtl;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--container-bg);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* ظل أعمق لاحترافية أكبر */
+    border-top: 5px solid var(--primary-color);
+}
+
+h1 {
+    color: var(--primary-color);
+    font-size: 30px; /* خط أكبر للعنوان */
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.project-motto {
+    font-size: 16px;
+    font-weight: 500;
+    color: #555;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+/* ... باقي تنسيق العناصر (textarea, label, buttons) كما هو ... */
+
+/* ---------------------------------- */
+/* تنسيق أزرار اختيار الإطار (Radio Buttons) */
+/* ---------------------------------- */
+.framework-selector-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.framework-selector-buttons input[type="radio"] {
+    display: none; 
+}
+
+.framework-selector-buttons label {
+    display: block;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px; /* خط واضح */
+    font-weight: 600;
+    color: #333;
+    transition: all 0.3s;
+    text-align: center;
+    flex-grow: 1; 
+    margin-bottom: 0;
+}
+
+.framework-selector-buttons label:hover {
+    background-color: #f0f0f5;
+    border-color: var(--secondary-color);
+}
+
+.framework-selector-buttons input[type="radio"]:checked + label {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(26, 44, 91, 0.4); 
+}
+
+
+/* ... باقي تنسيق أزرار الإجراءات ... */
+
+/* ---------------------------------- */
+/* تنسيق التذييل (Footer) ومعلومات التواصل */
+/* ---------------------------------- */
+footer {
+    max-width: 900px;
+    margin: 20px auto 0;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 14px; 
+    color: #444; 
+    border-top: 2px solid #ddd;
+    line-height: 2;
+}
+
+footer p {
+    margin: 4px 0; 
+}
+
+.contact-label {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.contact-separator {
+    margin: 0 10px;
+    color: #ccc;
+}
+
+/* تنسيق رابط الواتساب الجذاب */
+.whatsapp-link {
+    color: var(--whatsapp-color) !important;
+    text-decoration: none;
+    font-weight: 700; 
+    font-size: 15px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    background-color: rgba(37, 211, 102, 0.1); 
+    transition: all 0.3s ease;
+}
+
+.whatsapp-link:hover {
+    background-color: var(--whatsapp-color);
+    color: white !important;
+    text-decoration: none;
+}
+
+/* تنسيق رابط البريد الإلكتروني */
+.email-link {
+    color: var(--email-color);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    background-color: rgba(212, 70, 56, 0.1); 
+    transition: all 0.3s ease;
+}
+
+.email-link:hover {
+    background-color: var(--email-color);
+    color: white !important;
+    text-decoration: none;
+}
